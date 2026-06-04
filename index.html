@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Titan Fitness is a neighborhood gym in Cairo focused on strength, coaching, and simple membership plans without hidden fees."
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Titan Fitness | Strength Gym in Cairo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="logo">TITAN<span>.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#why-us">Why Us</a>
+        <a href="#memberships">Memberships</a>
+        <a href="#results">Results</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#classes">Classes</a>
+        <a href="#contact" class="nav-cta">Join Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80"
+        alt="Athlete training in premium gym"
+        loading="eager"
+        fetchpriority="high"
+      >
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-floating f1"></div>
+    <div class="hero-floating f2"></div>
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="hero-content">
+        <div class="hero-tag"><i class="fas fa-dumbbell"></i> Local Gym. Serious Training.</div>
+        <h1>
+          Train Consistently.<br>
+          <span class="gold">Feel Stronger Each Month.</span>
+        </h1>
+        <p>We're not the fanciest place in town, and that's fine. People come here for proper coaching, solid equipment, and a routine they can actually keep.</p>
+        <div class="hero-buttons">
+          <a href="#memberships" class="btn btn-primary">See Plans &amp; Pricing <i class="fas fa-arrow-right"></i></a>
+          <a href="#why-us" class="btn btn-secondary">Take a Tour</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <h3><span class="counter" data-target="1800">0</span>+</h3>
+            <p>Active Members</p>
+          </div>
+          <div class="hero-stat">
+            <h3><span class="counter" data-target="22">0</span></h3>
+            <p>Certified Coaches</p>
+          </div>
+          <div class="hero-stat">
+            <h3><span class="counter" data-target="7">0</span></h3>
+            <p>Years in Cairo</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-item">
+        <i class="fas fa-calendar-check"></i>
+        <span>Operating since 2018</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-id-badge"></i>
+        <span>All coaches certified</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-star"></i>
+        <span>4.8 Google rating</span>
+        <span class="trust-stars">★★★★★</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-users"></i>
+        <span>Peak hours are 7–10 PM (mornings are quieter)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Why People Actually <span class="gold">Stay</span></h2>
+      <p class="section-subtitle">We built this for people who are done making excuses. Here's what that actually looks like.</p>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-user-graduate"></i></div>
+          <h3>Trainers Who Actually Watch</h3>
+          <p>They'll fix your form, push you when you're slacking, and yeah — they'll remember your name. Imagine that.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+          <h3>Equipment That Isn't Broken</h3>
+          <p>Technogym and Life Fitness gear, actually maintained. Enough racks that you won't spend half your workout waiting.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-apple-alt"></i></div>
+          <h3>Nutrition. Not Nonsense.</h3>
+          <p>Our dietitians don't do fad diets. They'll figure out what works for your actual life and help you stick to it.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-spa"></i></div>
+          <h3>Recovery, Finally</h3>
+          <p>Infrared sauna, cold plunge, compression therapy. Because smashing PRs means nothing if you can't move the next day.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-users"></i></div>
+          <h3>Classes That Don't Suck</h3>
+          <p>HIIT, boxing, CrossFit, yoga — 60+ a week. No extra charges. Show up, sweat, leave. Simple.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-clock"></i></div>
+          <h3>6 AM to Midnight. Every Day.</h3>
+          <p>Early bird, night owl, or somewhere in between. Doors are open when you need them. No excuses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEMBERSHIPS ===== -->
+  <section class="section" id="memberships">
+    <div class="container">
+      <div class="section-label">Membership Plans</div>
+      <h2 class="section-title">Choose Your <span class="gold">Path</span></h2>
+      <p class="section-subtitle">Simple pricing, month-to-month options, and no sign-up drama.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <p class="pricing-name">Basic</p>
+          <div class="pricing-price">
+            <span class="amount">400</span>
+            <span class="period">EGP / 1 month</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Full Gym Access</li>
+            <li><i class="fas fa-check"></i> Personal Locker</li>
+            <li><i class="fas fa-check"></i> 1 InBody Test</li>
+            <li><i class="fas fa-check"></i> Access to beginner onboarding session</li>
+            <li><i class="fas fa-times" style="color:#555;"></i> Cardio Area</li>
+            <li><i class="fas fa-times" style="color:#555;"></i> Personal Trainer</li>
+          </ul>
+          <a href="#" class="btn btn-secondary">Get Started</a>
+        </div>
+        <div class="pricing-card featured reveal">
+          <div class="pricing-badge">Most Popular</div>
+          <p class="pricing-name">Premium</p>
+          <div class="pricing-price">
+            <span class="amount">1,000</span>
+            <span class="period">EGP / 3 months</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Full Gym + Cardio Access</li>
+            <li><i class="fas fa-check"></i> 2 InBody Tests</li>
+            <li><i class="fas fa-check"></i> 10% Off Supplements</li>
+            <li><i class="fas fa-check"></i> Freeze up to 7 Days</li>
+            <li><i class="fas fa-check"></i> Personal Locker</li>
+            <li><i class="fas fa-times" style="color:#555;"></i> Trainer Follow-Up</li>
+          </ul>
+          <a href="#" class="btn">Get Started</a>
+        </div>
+        <div class="pricing-card reveal">
+          <p class="pricing-name">Professional</p>
+          <div class="pricing-price">
+            <span class="amount">1,800</span>
+            <span class="period">EGP / 6 months</span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Full Gym + Cardio Access</li>
+            <li><i class="fas fa-check"></i> Monthly Body Analysis</li>
+            <li><i class="fas fa-check"></i> Trainer Follow-Up Program</li>
+            <li><i class="fas fa-check"></i> Freeze up to 21 Days</li>
+            <li><i class="fas fa-check"></i> Free CrossFit Class</li>
+            <li><i class="fas fa-check"></i> Personal Locker</li>
+          </ul>
+          <a href="#" class="btn btn-secondary">Get Started</a>
+        </div>
+      </div>
+      <p class="pricing-note">Prices updated: February 2026. Ask front desk about student discounts and family bundles.</p>
+    </div>
+  </section>
+
+  <!-- ===== TRANSFORMATION SHOWCASE ===== -->
+  <section class="section" id="results">
+    <div class="container">
+      <div class="section-label">Real Results</div>
+      <h2 class="section-title">Transformation <span class="gold">Stories</span></h2>
+      <p class="section-subtitle">These are regular members with regular schedules. Nothing extreme, just consistent work.</p>
+      <div class="transform-wrapper">
+        <div class="before-after" id="beforeAfter">
+          <img
+            class="before-img"
+            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
+            alt="Before transformation"
+            loading="lazy"
+          >
+          <img
+            class="after-img"
+            src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80"
+            alt="After transformation"
+            loading="lazy"
+          >
+          <div class="slider-line"></div>
+          <div class="slider-handle" id="sliderHandle">
+            <i class="fas fa-arrows-left-right"></i>
+          </div>
+          <span class="transform-label before">Before</span>
+          <span class="transform-label after">After</span>
+        </div>
+        <div class="transform-stories">
+          <div class="story-card reveal">
+            <div class="stat">-11 kg</div>
+            <div class="label">In 4 Months</div>
+            <p>"I trained 4 days a week and followed the nutrition plan 80% of the time. The progress was steady, and I finally fixed my sleep too."</p>
+            <div class="name">— Menna A., member since 2024</div>
+          </div>
+          <div class="story-card reveal">
+            <div class="stat">+6 kg</div>
+            <div class="label">Lean Muscle in 6 Months</div>
+            <p>"No crazy bulking. Just structured strength work and proper recovery. My lifts and posture both improved."</p>
+            <div class="name">— Omar K., member since 2023</div>
+          </div>
+          <div class="story-card reveal">
+            <div class="stat">90 Days</div>
+            <div class="label">Back to Training Routine</div>
+            <p>"After a long break, the coaches helped me restart safely. I now train consistently without knee pain."</p>
+            <div class="name">— Rana M., member since 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRAINERS ===== -->
+  <section class="section" id="trainers">
+    <div class="container">
+      <div class="section-label">Expert Team</div>
+      <h2 class="section-title">Meet Your <span class="gold">Coaches</span></h2>
+      <p class="section-subtitle">These are the people who will train you. They know their stuff.</p>
+      <div class="trainers-grid trainers-grid--compact">
+        <div class="trainer-card reveal">
+          <img
+            class="trainer-img"
+            src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400&q=80"
+            alt="Coach Ahmed El-Sayed"
+            loading="lazy"
+          >
+          <div class="trainer-info">
+            <h3>Ahmed El-Sayed</h3>
+            <p class="specialty">Strength &amp; Conditioning</p>
+            <p class="exp">NASM-CPT &middot; 9 years coaching experience</p>
+          </div>
+        </div>
+        <div class="trainer-card reveal">
+          <img
+            class="trainer-img"
+            src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80"
+            alt="Coach Salma Hisham"
+            loading="lazy"
+          >
+          <div class="trainer-info">
+            <h3>Salma Hisham</h3>
+            <p class="specialty">Fat Loss &amp; Lifestyle Coaching</p>
+            <p class="exp">ISSA Certified &middot; 7 years coaching experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FACILITIES ===== -->
+  <section class="section" id="facilities">
+    <div class="container">
+      <div class="section-label">Our Facilities</div>
+      <h2 class="section-title">Premium <span class="gold">Environment</span></h2>
+      <p class="section-subtitle">Clean space, maintained machines, and enough room to train without waiting forever.</p>
+      <div class="facilities-masonry reveal">
+        <div class="facility-item">
+          <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=600&q=80" alt="Cardio area with premium treadmills" loading="lazy">
+          <div class="facility-overlay"><h3>Cardio Area <span>State-of-the-art equipment</span></h3></div>
+        </div>
+        <div class="facility-item">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Weightlifting zone" loading="lazy">
+          <div class="facility-overlay"><h3>Weightlifting Zone <span>Elite platforms &amp; racks</span></h3></div>
+        </div>
+        <div class="facility-item">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&q=80" alt="Swimming pool" loading="lazy">
+          <div class="facility-overlay"><h3>Swimming Pool <span>Olympic-size lap pool</span></h3></div>
+        </div>
+        <div class="facility-item">
+          <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=600&q=80" alt="Boxing ring area" loading="lazy">
+          <div class="facility-overlay"><h3>Boxing Area <span>Professional ring &amp; bags</span></h3></div>
+        </div>
+        <div class="facility-item">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Recovery lounge with spa" loading="lazy">
+          <div class="facility-overlay"><h3>Recovery Lounge <span>Infrared sauna &amp; cryotherapy</span></h3></div>
+        </div>
+        <div class="facility-item">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80" alt="Group training hall" loading="lazy">
+          <div class="facility-overlay"><h3>Group Training Hall <span>60+ weekly classes</span></h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLASSES ===== -->
+  <section class="section" id="classes">
+    <div class="container">
+      <div class="section-label">Fitness Classes</div>
+      <h2 class="section-title">Find Your <span class="gold">Flow</span></h2>
+      <p class="section-subtitle">A small weekly schedule that actually runs on time. Included with membership.</p>
+      <div class="classes-table-wrapper reveal">
+        <table class="classes-table">
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Level</th>
+              <th>Duration</th>
+              <th>Morning</th>
+              <th>Evening</th>
+              <th>Instructor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="class-name"><i class="fas fa-fire" style="color:var(--gold);margin-right:8px;"></i> CrossFit</td>
+              <td><span class="class-tag">All Levels</span></td>
+              <td class="class-time">60 min</td>
+              <td class="class-time">7:00 AM</td>
+              <td class="class-time">6:00 PM</td>
+              <td>Coach Ahmed</td>
+            </tr>
+            <tr>
+              <td class="class-name"><i class="fas fa-bolt" style="color:var(--gold);margin-right:8px;"></i> HIIT</td>
+              <td><span class="class-tag">Intermediate</span></td>
+              <td class="class-time">45 min</td>
+              <td class="class-time">8:00 AM</td>
+              <td class="class-time">7:00 PM</td>
+              <td>Coach Salma</td>
+            </tr>
+            <tr>
+              <td class="class-name"><i class="fas fa-peace" style="color:var(--gold);margin-right:8px;"></i> Yoga Mobility</td>
+              <td><span class="class-tag">Beginner</span></td>
+              <td class="class-time">50 min</td>
+              <td class="class-time">9:00 AM</td>
+              <td class="class-time">8:00 PM</td>
+              <td>Coach Lina</td>
+            </tr>
+            <tr>
+              <td class="class-name"><i class="fas fa-fist-raised" style="color:var(--gold);margin-right:8px;"></i> Boxing Basics</td>
+              <td><span class="class-tag">All Levels</span></td>
+              <td class="class-time">45 min</td>
+              <td class="class-time">10:00 AM</td>
+              <td class="class-time">5:30 PM</td>
+              <td>Coach Kareem</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-label">Testimonials</div>
+      <h2 class="section-title">What Members <span class="gold">Say</span></h2>
+      <p class="section-subtitle">We could talk all day. Here's what actual members say.</p>
+      <div class="testimonials-carousel">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Clean space, no waiting forever for equipment, and coaches that actually correct your form. I dropped 7 kg in about 3 months."</blockquote>
+          <div class="testimonial-author">
+            <div><div class="name">Mahmoud H.</div><div class="role">Member since 2024</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"I joined for post-pregnancy fitness. The schedule is flexible and the team helped me build consistency without overtraining."</blockquote>
+          <div class="testimonial-author">
+            <div><div class="name">Nadine S.</div><div class="role">Member since 2023</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★☆</div>
+          <blockquote>"Good value for the price and classes are on time. The app reminders and coach follow-up made a big difference for me."</blockquote>
+          <div class="testimonial-author">
+            <div><div class="name">Youssef A.</div><div class="role">Member since 2025</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOBILE APP ===== -->
+  <section class="section" id="app">
+    <div class="container">
+      <div class="section-label">Mobile App</div>
+      <h2 class="section-title">Your Gym in Your <span class="gold">Pocket</span></h2>
+      <p class="section-subtitle">Use the app to book classes, follow your plan, and keep your coach updated between sessions.</p>
+      <div class="app-wrapper">
+        <div class="app-mockup reveal">
+          <div class="notch"></div>
+          <div class="screen">
+            <div class="status-bar">
+              <span>9:41</span>
+              <span><i class="fas fa-signal"></i> <i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></span>
+            </div>
+            <div class="app-header">
+              <h4>Titan Fitness</h4>
+              <p>Good morning, Alex</p>
+            </div>
+            <div class="app-metric">
+              <div style="display:flex;justify-content:space-between;">
+                <span class="val">8,742</span>
+                <span class="lbl">Daily Goal: 10k</span>
+              </div>
+              <div class="bar"><div class="fill" style="width:87%;"></div></div>
+            </div>
+            <div class="app-metric">
+              <div style="display:flex;justify-content:space-between;">
+                <span class="val">45 min</span>
+                <span class="lbl">Workout Duration</span>
+              </div>
+              <div class="bar"><div class="fill" style="width:75%;"></div></div>
+            </div>
+            <div style="margin-top:auto;display:flex;justify-content:space-around;padding-top:16px;border-top:1px solid var(--glass-border);">
+              <div style="text-align:center;color:var(--gold);"><i class="fas fa-home"></i><div style="font-size:10px;color:var(--text-secondary);margin-top:4px;">Home</div></div>
+              <div style="text-align:center;color:var(--text-secondary);"><i class="fas fa-calendar"></i><div style="font-size:10px;color:var(--text-secondary);margin-top:4px;">Classes</div></div>
+              <div style="text-align:center;color:var(--text-secondary);"><i class="fas fa-chart-line"></i><div style="font-size:10px;color:var(--text-secondary);margin-top:4px;">Progress</div></div>
+              <div style="text-align:center;color:var(--text-secondary);"><i class="fas fa-user"></i><div style="font-size:10px;color:var(--text-secondary);margin-top:4px;">Profile</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="app-features-list">
+          <div class="app-feature reveal">
+            <div class="icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+              <h4>Track Workouts</h4>
+              <p>Every rep, set, and lift logged automatically. See your progress add up in real time.</p>
+            </div>
+          </div>
+          <div class="app-feature reveal">
+            <div class="icon"><i class="fas fa-calendar-check"></i></div>
+            <div>
+              <h4>Book Classes</h4>
+              <p>Never show up to a full class again. Book your spot in seconds from your phone.</p>
+            </div>
+          </div>
+          <div class="app-feature reveal">
+            <div class="icon"><i class="fas fa-bullseye"></i></div>
+            <div>
+              <h4>View Progress</h4>
+              <p>Charts, trends, milestones — see exactly how far you've come and what's working.</p>
+            </div>
+          </div>
+          <div class="app-feature reveal">
+            <div class="icon"><i class="fas fa-utensils"></i></div>
+            <div>
+              <h4>Nutrition Tracking</h4>
+              <p>Snap a photo of your meal, get instant macros, and adjust on the fly with coach input.</p>
+            </div>
+          </div>
+          <div class="store-badges">
+            <div class="store-badge">
+              <i class="fab fa-apple"></i>
+              <div>
+                <div class="label">Download on the</div>
+                <div class="name">App Store</div>
+              </div>
+            </div>
+            <div class="store-badge">
+              <i class="fab fa-google-play"></i>
+              <div>
+                <div class="label">Get it on</div>
+                <div class="name">Google Play</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq" style="background:var(--surface);">
+    <div class="container">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Frequently Asked <span class="gold">Questions</span></h2>
+      <p class="section-subtitle" style="margin:0 auto 20px;text-align:center;">Questions we hear at the front desk almost every day.</p>
+      <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
+        <div class="faq-item active" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name">
+            <span>How much does a membership cost?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">400 EGP for a month gets you the gym and a locker. 1,000 for 3 months (most people pick this one). 1,800 for 6 months with trainer follow-ups. No sign-up fees, no surprises.</p>
+          </div>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name">
+            <span>What is your cancellation policy?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Month to month. No contracts. Want out? Give us 30 days heads up. No fees, no forms, no drama.</p>
+          </div>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name">
+            <span>Can I try before I join?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Of course. You get 3 free trial days with full access. If you want, we can also book a short intro session with a coach.</p>
+          </div>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <button class="faq-question" itemprop="name">
+            <span>Do you offer personal training?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Yup. All certified, all experienced. Premium gets 4 sessions a month. Professional gets unlimited. Basic members can buy sessions at a discount.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="final-cta" id="contact">
+    <div class="container">
+      <div class="reveal">
+        <h2>Want to <span class="gold">Try a Session</span>?</h2>
+        <p>Message us on WhatsApp, drop by for a quick tour, or start with the 3-day trial. Whatever feels easier.</p>
+        <a href="https://wa.me/201012345678" class="btn btn-primary" style="font-size:18px;padding:20px 56px;">
+          Chat on WhatsApp <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">TITAN<span>.</span></a>
+          <p>Built for people who want a consistent routine: train, recover, repeat. Friendly team, direct coaching, and no unnecessary upselling.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/titanfitnesscairo" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/titanfitnesscairo" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com/@titanfitnesscairo" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://tiktok.com/@titanfitnesscairo" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://linkedin.com/company/titanfitnesscairo" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#memberships">Memberships</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#classes">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>More</h4>
+          <ul>
+            <li><a href="#">Member Updates</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 14 Abbas El Akkad St, Nasr City<br>Cairo, Egypt</li>
+            <li><i class="fas fa-clock"></i> Sat–Thu: 6 AM — 12 AM &middot; Fri: 2 PM — 11 PM</li>
+            <li><i class="fas fa-phone"></i> <a href="tel:+201012345678">+20 101 234 5678</a></li>
+            <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/201012345678">WhatsApp us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Titan Fitness. All rights reserved.</p>
+        <p>Made in Cairo</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
